@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "supabase-ai-notebook": {
+      "url": "https://mcp.supabase.com/mcp",
+      "env": {
+        "SUPABASE_PROJECT_REF": "nhgqxzpztlqljidtcdng",
+        "SUPABASE_ACCESS_TOKEN": "sbp_a0a91c875c51516bb13988686da4c73532c78ea2"
+      },
+      "args": {
+        "project": "nhgqxzpztlqljidtcdng",
+        "readOnly": true,
+        "featureGroups": ["database", "auth", "storage"]
+      }
+    }
+  }
+}
